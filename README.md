@@ -27,4 +27,4 @@ The purpose of this project is to analyze sales performance across the Northeast
 
 Watch the recorded video of the analysis:
 
-[Link]
+[View Project Presentation](https://drive.google.com/file/d/1SjP3vnfwMBo8l15_30OBCl43qHjf243G/view?usp=drive_link)
